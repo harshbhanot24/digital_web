@@ -1,0 +1,10 @@
+export { HeroSection } from './HeroSection';
+export { BrandSection } from './BrandSection';
+export { ContentSection } from './ContentSection';
+export { WebsiteSection } from './WebsiteSection';
+export { CampaignSection } from './CampaignSection';
+export { GenZSection } from './GenZSection';
+export { ResultsSection } from './ResultsSection';
+export { TeamSection } from './TeamSection';
+export { ServicesSection } from './ServicesSection';
+export { ContactSection } from './ContactSection';
